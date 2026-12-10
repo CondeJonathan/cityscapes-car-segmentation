@@ -93,7 +93,7 @@ The notebooks were run on **Google Colab with a GPU runtime (Tesla T4)**, opened
 
 Package versions are listed in `requirements.txt`. Do not reinstall PyTorch in Colab; the notebooks install only `kagglehub` and `segmentation-models-pytorch` where needed.
 
-Lightweight result files (`.json`, `.csv`) and figures are copied from Drive to `results/<method>/`. Checkpoints (`*.pt`), the Random Forest model (`*.joblib`), predicted masks (`*.npz`), and the cache are excluded by `.gitignore`.
+All results, tables, and figures are saved in the executed notebook outputs. The result files (`.json`, `.csv`), figures, checkpoints (`*.pt`), Random Forest model (`*.joblib`), predicted masks (`*.npz`), and the cache stay in Google Drive and are not part of this repository; `.gitignore` excludes the large file types.
 
 ## Repository structure
 
@@ -105,7 +105,7 @@ Lightweight result files (`.json`, `.csv`) and figures are copied from Drive to 
 05_random_forest_pixels.ipynb     bonus fourth method
 06_ablation_baseline.ipynb        bonus loss ablation of method 1
 07_comparison_and_analysis.ipynb  comparison, failure analysis, efficiency, robustness
-results/                          saved result files and figures
+results/                          midterm baseline results (JSON)
 requirements.txt
 ```
 
