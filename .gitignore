@@ -224,3 +224,19 @@ __marimo__/
 
 # Model checkpoints
 checkpoints/
+
+# Course project: datasets, caches, checkpoints, and credentials are never committed.
+# Lightweight results (.json, .csv) in results/ are committed.
+data/
+cache/
+cityscapes_cache/
+cityscapes_outputs/
+*.pt
+*.pth
+*.npy
+*.npz
+*.pkl
+*.joblib
+kaggle.json
+.ipynb_checkpoints/
+.DS_Store
