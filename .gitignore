@@ -240,3 +240,4 @@ cityscapes_outputs/
 kaggle.json
 .ipynb_checkpoints/
 .DS_Store
+results/

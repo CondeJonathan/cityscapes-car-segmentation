@@ -105,7 +105,6 @@ All results, tables, and figures are saved in the executed notebook outputs. The
 05_random_forest_pixels.ipynb     bonus fourth method
 06_ablation_baseline.ipynb        bonus loss ablation of method 1
 07_comparison_and_analysis.ipynb  comparison, failure analysis, efficiency, robustness
-results/                          midterm baseline results (JSON)
 requirements.txt
 ```
 
