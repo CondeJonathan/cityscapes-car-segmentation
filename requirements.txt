@@ -1,0 +1,25 @@
+# Packages used by the notebooks. All runs used Google Colab (Python 3.13, Tesla T4 GPU).
+#
+# Pinned: versions printed in the saved notebook outputs of the Colab runs.
+# Unpinned: preinstalled in Colab; their versions were not printed in the outputs.
+#   To pin them, run in a Colab cell:
+#   !pip list | grep -iE "numpy|pandas|matplotlib|pillow|tqdm|joblib|kagglehub|timm"
+#
+# In Colab, do not reinstall PyTorch or torchvision. The notebooks install only what is missing:
+#   %pip install -q kagglehub                              (notebooks 01, 02, 04)
+#   %pip install -q kagglehub segmentation-models-pytorch  (notebook 03)
+#   %pip install -q segmentation-models-pytorch            (notebook 07)
+
+torch==2.14.1             # Colab build 2.14.1+cu130 (notebooks 02-04, 06, 07)
+torchvision==0.29.1       # Colab build 0.29.1+cu130 (notebooks 04, 07)
+segmentation-models-pytorch==0.6.0   # notebooks 03, 07
+scikit-learn==1.6.1       # notebook 05
+opencv-python==4.14.0.*   # notebook 05 (cv2.__version__ printed 4.14.0; pip builds add a fourth number)
+
+numpy
+pandas
+matplotlib
+pillow
+tqdm
+joblib
+kagglehub
